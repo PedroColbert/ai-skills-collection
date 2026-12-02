@@ -45,4 +45,5 @@
 
 ## 🧪 Used in / Usada em
 
-_Not used in a project yet / Ainda não usada em projeto._
+- **2026-12-01 — mktafility** (affiliate-deals portal, Next.js): replaced the sidebar with a floating glass capsule menu centred at the top (bottom tab bar on phones) with a sliding active pill, glass cards over soft ambient light, near-opaque nested menus, scroll-edge blur and reduced-transparency fallbacks.
+- **2026-12-01 — mktafility** (portal de ofertas de afiliados, Next.js): trocou a barra lateral por um menu flutuante de vidro no centro do topo (barra de abas embaixo no celular) com cápsula deslizando até a página ativa, cartões de vidro sobre luz ambiente suave, menus suspensos quase opacos, desfoque na borda de rolagem e alternativa para quem pede menos transparência.
