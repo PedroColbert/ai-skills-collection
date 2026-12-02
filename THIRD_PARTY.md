@@ -28,6 +28,7 @@ Todos os arquivos destas skills, exceto o `STUDY.md`, pertencem aos autores orig
 | learn-taste | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | (c) 2026 Emil Kowalski |
 | pick-ui-library | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | (c) 2026 Emil Kowalski |
 | ask-sonner | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | (c) 2026 Emil Kowalski |
+| design-taste-frontend | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT (bundled photos keep their own licences, listed in `assets/photos/photos.json`) | (c) 2026 Leonxlnx |
 | ask-emil | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | (c) 2026 Emil Kowalski |
 | write-swift | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | (c) 2026 Emil Kowalski |
 | better-colors | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | MIT | (c) 2026 Jakub Krehel |

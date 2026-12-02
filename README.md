@@ -34,6 +34,7 @@ This repository is cloned directly into `~/.claude/skills/`, so every skill here
 | [frontend-design](frontend-design/STUDY.md) | Web design | Distinctive visual direction that doesn't look templated | [anthropics/skills](https://github.com/anthropics/skills) |
 | [build-awwwards-quality-sites](build-awwwards-quality-sites/STUDY.md) | Web design | Art-directed, motion-rich portfolio and landing sites | [MengTo/Skills](https://github.com/MengTo/Skills) |
 | [awwwards](awwwards/STUDY.md) | Web design | Award-caliber sites from a one-line brief, with blind-critic QA loop | [juliobsz/skills](https://github.com/juliobsz/skills) |
+| [design-taste-frontend](design-taste-frontend/STUDY.md) | Web design | "tasteskill": anti-slop company sites at figma.com / x.ai level, with a browser finish gate | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
 | [jury](jury/STUDY.md) | Web design | Scores a site like an Awwwards jury, from screenshots and measurements | [juliobsz/skills](https://github.com/juliobsz/skills) |
 | [ui-ux-pro-max](ui-ux-pro-max/STUDY.md) | UI/UX | Searchable local database of styles, palettes, fonts and UX rules | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | [emil-design-eng](emil-design-eng/STUDY.md) | UI polish | Design-engineering details that make interfaces feel great | [emilkowalski/skills](https://github.com/emilkowalski/skills) |

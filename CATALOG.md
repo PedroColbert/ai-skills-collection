@@ -59,6 +59,13 @@ Guia rápido de decisão: qual skill usar em cada situação.
 - **Requires / Requer:** Node 20+, Playwright + axe-core for QA scripts.
 - 📄 [awwwards](awwwards/STUDY.md) · [jury](jury/STUDY.md)
 
+### design-taste-frontend (tasteskill)
+- **EN:** Anti-slop company and landing sites at the figma.com / x.ai bar: copy first, business kind decides effects vs. photographs, dealt (not chosen) hero/palette/type, hover layer on everything, and a headless-Chrome finish gate (`GATE: PASS`).
+- **PT:** Sites de empresa e landing pages sem cara de template, no nível de figma.com / x.ai: texto primeiro, o tipo de negócio decide entre efeitos e fotos, topo/paleta/fontes sorteados, resposta ao mouse em tudo e checagem final num Chrome sem janela.
+- **Use when / Usar quando:** a public site looks generic or "AI-made" / um site público está genérico. **Avoid / Evitar:** logged-in app UIs and dashboards (borrow the principles only) / painéis com login (usar só os princípios).
+- **Requires / Requer:** Node 22+, Chrome or Edge; ~39 MB. Adds a Stop hook (`gate.mjs`).
+- 📄 [STUDY.md](design-taste-frontend/STUDY.md)
+
 ### ui-ux-pro-max
 - **EN:** Offline searchable database (styles, palettes, font pairings, UX rules, 22 stacks) + design-system generator (`MASTER.md`). Python 3.
 - **PT:** Banco de dados local (estilos, paletas, fontes, regras de UX, 22 stacks) + gerador de design system. Python 3.
