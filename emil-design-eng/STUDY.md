@@ -49,3 +49,5 @@
 
 - **2026-11-15 — pedro-colbert-portfolio** (online CV site, Vite + TS + GSAP + React islands): installed as a project skill for the site's design and motion work.
 - **2026-11-15 — pedro-colbert-portfolio** (currículo online, Vite + TS + GSAP + ilhas React): instalada como skill do projeto para o design e as animações do site.
+- **2026-12-01 — mktafility** (personal affiliate-marketing dashboard, Next.js 16): polish review of the portal; found missing press feedback, silent server actions (no pending/optimistic state), native confirm() dialogs, loading-skeleton flash and an over-broad reduced-motion rule.
+- **2026-12-01 — mktafility** (painel pessoal de marketing de afiliados, Next.js 16): revisão de acabamento do portal; apontou falta de resposta ao clique, ações sem estado de espera, confirm() nativo, skeleton piscando e regra de movimento reduzido ampla demais.
