@@ -66,6 +66,7 @@ This repository is cloned directly into `~/.claude/skills/`, so every skill here
 | Collection | What it is | Notes |
 |---|---|---|
 | [ECC — Everything Claude Code](_studies/ecc/STUDY.md) | Agent-harness toolkit: 328 skills, 72 agents, hooks, rules, memory | Analysed for fit and risk; key ideas and cherry-pick list documented |
+| [dataviz](_studies/dataviz/STUDY.md) | Built-in Claude Code skill: chart form, color roles and a runnable colorblind-safety validator | Built-in, not copied here; notes and usage log only |
 
 ➡️ Full details, use cases and combinations: **[CATALOG.md](CATALOG.md)**
 

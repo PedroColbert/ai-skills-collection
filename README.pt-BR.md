@@ -66,6 +66,7 @@ Este repositório fica clonado direto em `~/.claude/skills/`, então toda skill 
 | Coleção | O que é | Observações |
 |---|---|---|
 | [ECC — Everything Claude Code](_studies/ecc/STUDY.md) | Kit de "harness" para agentes: 328 skills, 72 agentes, hooks, regras, memória | Analisado quanto a encaixe e riscos; ideias principais e lista de skills para trazer documentadas |
+| [dataviz](_studies/dataviz/STUDY.md) | Skill embutida do Claude Code: forma do gráfico, papel das cores e validador de daltonismo executável | Embutida, não copiada aqui; só notas e registro de uso |
 
 ➡️ Detalhes, casos de uso e combinações: **[CATALOG.md](CATALOG.md)**
 

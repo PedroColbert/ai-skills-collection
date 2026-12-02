@@ -145,6 +145,12 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Cherry-pick candidates / Candidatas a trazer:** `vite-patterns`, `typescript-patterns`, `react-patterns`, `react-performance`, `make-interfaces-feel-better`, `frontend-a11y`, `seo`, `verification-loop`, `tdd-workflow`, `search-first`.
 - 📄 [STUDY.md](_studies/ecc/STUDY.md)
 
+### dataviz (built-in / embutida)
+- **EN:** Claude Code built-in skill for charts and dashboards: pick the form, assign color by role, then run a validator for colorblind safety and contrast.
+- **PT:** Skill embutida do Claude Code para gráficos e painéis: escolher a forma, dar cor pela função e rodar um validador de daltonismo e contraste.
+- **Use when / Usar quando:** any chart, KPI tile or dashboard / qualquer gráfico, indicador ou painel.
+- 📄 [STUDY.md](_studies/dataviz/STUDY.md)
+
 ---
 
 ## 🔭 Wishlist / Para estudar
