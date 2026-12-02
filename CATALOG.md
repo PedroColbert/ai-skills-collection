@@ -84,6 +84,12 @@ Guia rápido de decisão: qual skill usar em cada situação.
 - **Use when / Usar quando:** "review my UI" before shipping / "revise minha UI" antes de publicar. **Needs internet / Precisa de internet.**
 - 📄 [STUDY.md](web-design-guidelines/STUDY.md)
 
+### vercel-react-best-practices
+- **EN:** Vercel's ~70 React/Next.js performance rules ranked by impact: waterfalls, bundle size, Server Actions auth, RSC props, re-renders.
+- **PT:** As ~70 regras de desempenho da Vercel para React/Next.js, por impacto: cascatas, bundle, autenticação em Server Actions, props de RSC, re-renders.
+- **Use when / Usar quando:** writing or reviewing React/Next.js code, "this page is slow" / escrever ou revisar React/Next.js, "essa página está lenta". **Pairs with / Combina com:** `web-design-guidelines`, `mobile-native`.
+- 📄 [STUDY.md](vercel-react-best-practices/STUDY.md)
+
 ---
 
 ## 🪄 Emil Kowalski's motion & design toolkit

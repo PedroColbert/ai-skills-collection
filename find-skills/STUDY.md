@@ -65,3 +65,5 @@ npx skills init my-skill               # scaffold your own
 
 - **2026-11-23 — alessandra-colbert-portfolio**: searched "awwwards", "portfolio website", "scroll animation"; vetted candidates by installs, stars and license and picked `juliobsz/skills` (awwwards + jury).
 - **2026-11-23 — alessandra-colbert-portfolio**: buscou "awwwards", "portfolio website", "scroll animation"; avaliou candidatas por instalações, estrelas e licença e escolheu `juliobsz/skills` (awwwards + jury).
+- **2026-12-02 — MKTafility**: searched for mobile web/PWA and Next.js skills; picked `vercel-react-best-practices` (vercel-labs, MIT) and used the already-installed `mobile-native`.
+- **2026-12-02 — MKTafility**: buscou skills de web mobile/PWA e Next.js; escolheu `vercel-react-best-practices` (vercel-labs, MIT) e usou a `mobile-native` que já estava instalada.

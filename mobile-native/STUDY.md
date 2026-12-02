@@ -45,4 +45,5 @@
 
 ## 🧪 Used in / Usada em
 
-_Not used in a project yet / Ainda não usada em projeto._
+- **2026-12-02 — MKTafility**: made a Next.js portal usable on iPhone: no tap flash or input zoom, 44px tap targets, `dvh`, tables turned into card lists, scroll-snap carousel, Home Screen icon and manifest.
+- **2026-12-02 — MKTafility**: deixou um portal Next.js usável no iPhone: sem flash ao tocar nem zoom nos campos, alvos de 44px, `dvh`, tabelas viraram cartões, carrossel com scroll-snap, ícone da Tela de Início e manifest.

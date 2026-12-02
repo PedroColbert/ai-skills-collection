@@ -43,6 +43,7 @@ Este repositório fica clonado direto em `~/.claude/skills/`, então toda skill 
 | [better-typography](better-typography/STUDY.md) | Tipografia | Escala tipográfica, espaçamento, recursos da fonte, quebras | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | [better-layout](better-layout/STUDY.md) | Layout | Agrupamento, alinhamento e layouts que aguentam tradução e espelhamento | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | [web-design-guidelines](web-design-guidelines/STUDY.md) | Revisão de UI | Audita o código da interface pelas diretrizes da Vercel | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
+| [vercel-react-best-practices](vercel-react-best-practices/STUDY.md) | React / Next.js | Regras de desempenho da Vercel para React e Next.js, por impacto | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | [copywriting](copywriting/STUDY.md) | Conteúdo | Textos de página com afirmações comprováveis e sem cara de IA | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 | [animate-expo](animate-expo/STUDY.md) | Animação / React Native | Sequência de animação para Expo: Reanimated, gestos, vibração | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [gestures](gestures/STUDY.md) | Animação | Arrastar, deslizar e sheets que seguem o dedo e podem ser interrompidos | [emilkowalski/skills](https://github.com/emilkowalski/skills) |

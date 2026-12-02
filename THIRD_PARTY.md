@@ -44,6 +44,7 @@ Todos os arquivos destas skills, exceto o `STUDY.md`, pertencem aos autores orig
 | gsap-scrolltrigger | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT | (c) 2026 GreenSock |
 | ui-ux-pro-max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | (c) 2024 Next Level Builder |
 | web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT (stated in upstream README; no LICENSE file upstream) | Vercel, Inc. |
+| vercel-react-best-practices | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT (stated in upstream README) | Vercel, Inc. |
 
 Skills whose license does not allow redistribution are **not** copied here — only a study note under `_studies/` with a link to the original.
 
