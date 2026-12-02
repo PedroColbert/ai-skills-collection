@@ -57,3 +57,5 @@
 
 - **2026-12-01 — mktafility** (affiliate-deals portal, Next.js): studied tasteskill.dev as the quality bar and applied its principles (hover layer, press states, restraint, no violet, real content first) to a logged-in dashboard; the page run and gate were skipped because they target public marketing pages.
 - **2026-12-01 — mktafility** (portal de ofertas de afiliados, Next.js): usou o tasteskill.dev como referência de qualidade e aplicou os princípios (resposta ao mouse, clique que afunda, contenção, nada de violeta, conteúdo real primeiro) num painel com login; o roteiro de página e a checagem final ficaram de fora porque são para páginas públicas de marketing.
+- **2026-12-01 — mktafility** (redesign): used a public-domain landscape from the bundled photo library as a full-screen backdrop for a visionOS / Liquid Glass style dashboard.
+- **2026-12-01 — mktafility** (redesign): usou uma paisagem em domínio público da biblioteca de fotos da skill como fundo de tela inteira para um painel no estilo visionOS / Liquid Glass.
