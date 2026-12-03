@@ -164,6 +164,18 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Use when / Usar quando:** any chart, KPI tile or dashboard / qualquer gráfico, indicador ou painel.
 - 📄 [STUDY.md](_studies/dataviz/STUDY.md)
 
+### nodejs-backend-patterns ([wshobson/agents](https://github.com/wshobson/agents), MIT)
+- **EN:** Production Node.js patterns: graceful shutdown, retries with backoff, health checks, non-overlapping jobs.
+- **PT:** Padrões de Node.js em produção: desligamento gracioso, novas tentativas com espera, rota de saúde, tarefas sem sobreposição.
+- **Use when / Usar quando:** hardening a worker or API / endurecer um worker ou API.
+- 📄 [STUDY.md](_studies/nodejs-backend-patterns/STUDY.md)
+
+### cloud-design-patterns ([github/awesome-copilot](https://github.com/github/awesome-copilot), MIT)
+- **EN:** Reliability patterns catalog: retry, circuit breaker, leases, idempotency, delivery semantics, health monitoring.
+- **PT:** Catálogo de padrões de confiabilidade: nova tentativa, disjuntor, reservas, idempotência, garantia de entrega, monitoramento.
+- **Use when / Usar quando:** designing queues, workers and reconnect logic / projetar filas, workers e reconexão.
+- 📄 [STUDY.md](_studies/cloud-design-patterns/STUDY.md)
+
 ---
 
 ## 🔭 Wishlist / Para estudar

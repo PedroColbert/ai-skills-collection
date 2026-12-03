@@ -69,6 +69,8 @@ This repository is cloned directly into `~/.claude/skills/`, so every skill here
 |---|---|---|
 | [ECC — Everything Claude Code](_studies/ecc/STUDY.md) | Agent-harness toolkit: 328 skills, 72 agents, hooks, rules, memory | Analysed for fit and risk; key ideas and cherry-pick list documented |
 | [dataviz](_studies/dataviz/STUDY.md) | Built-in Claude Code skill: chart form, color roles and a runnable colorblind-safety validator | Built-in, not copied here; notes and usage log only |
+| [nodejs-backend-patterns](_studies/nodejs-backend-patterns/STUDY.md) | Production Node.js patterns: graceful shutdown, retries, health checks | Read and applied, not installed; notes and usage log |
+| [cloud-design-patterns](_studies/cloud-design-patterns/STUDY.md) | Reliability patterns: retry, circuit breaker, leases, delivery semantics | Read and applied, not installed; notes and usage log |
 
 ➡️ Full details, use cases and combinations: **[CATALOG.md](CATALOG.md)**
 
