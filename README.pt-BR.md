@@ -69,6 +69,7 @@ Este repositório fica clonado direto em `~/.claude/skills/`, então toda skill 
 |---|---|---|
 | [ECC — Everything Claude Code](_studies/ecc/STUDY.md) | Kit de "harness" para agentes: 328 skills, 72 agentes, hooks, regras, memória | Analisado quanto a encaixe e riscos; ideias principais e lista de skills para trazer documentadas |
 | [dataviz](_studies/dataviz/STUDY.md) | Skill embutida do Claude Code: forma do gráfico, papel das cores e validador de daltonismo executável | Embutida, não copiada aqui; só notas e registro de uso |
+| [security-review](_studies/security-review/STUDY.md) | Skill embutida do Claude Code: revisão de segurança do diff, só falhas de alta confiança | Embutida, não copiada aqui; só notas e registro de uso |
 | [nodejs-backend-patterns](_studies/nodejs-backend-patterns/STUDY.md) | Padrões de Node.js em produção: desligamento gracioso, novas tentativas, rota de saúde | Lida e aplicada, não instalada; notas e registro de uso |
 | [cloud-design-patterns](_studies/cloud-design-patterns/STUDY.md) | Padrões de confiabilidade: nova tentativa, disjuntor, reservas, garantia de entrega | Lida e aplicada, não instalada; notas e registro de uso |
 

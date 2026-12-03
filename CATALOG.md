@@ -164,6 +164,12 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Use when / Usar quando:** any chart, KPI tile or dashboard / qualquer gráfico, indicador ou painel.
 - 📄 [STUDY.md](_studies/dataviz/STUDY.md)
 
+### security-review (built-in / embutida)
+- **EN:** Claude Code built-in security review of the branch diff; keeps only high-confidence, exploitable findings after a strict false-positive filter.
+- **PT:** Revisão de segurança embutida do Claude Code sobre o diff da branch; só mantém falhas exploráveis e de alta confiança depois de um filtro rígido.
+- **Use when / Usar quando:** before publishing public routes, OAuth or data-access changes / antes de publicar rotas públicas, OAuth ou acesso novo a dados.
+- 📄 [STUDY.md](_studies/security-review/STUDY.md)
+
 ### nodejs-backend-patterns ([wshobson/agents](https://github.com/wshobson/agents), MIT)
 - **EN:** Production Node.js patterns: graceful shutdown, retries with backoff, health checks, non-overlapping jobs.
 - **PT:** Padrões de Node.js em produção: desligamento gracioso, novas tentativas com espera, rota de saúde, tarefas sem sobreposição.

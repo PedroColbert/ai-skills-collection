@@ -49,3 +49,5 @@
 
 - **2026-11-15 — pedro-colbert-portfolio** (online CV site, Vite + TS + GSAP + React islands): installed as a project skill for the site's design and motion work.
 - **2026-11-15 — pedro-colbert-portfolio** (currículo online, Vite + TS + GSAP + ilhas React): instalada como skill do projeto para o design e as animações do site.
+- **2026-12-03 — mktafility** (affiliate-offer SaaS, Next.js + Tailwind): audit before launch; found a broken anchor link and a paste handler that ignored the selection.
+- **2026-12-03 — mktafility** (SaaS de ofertas de afiliados, Next.js + Tailwind): auditoria antes do lançamento; achou um link de âncora quebrado e um colar que ignorava o texto selecionado.
