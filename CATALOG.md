@@ -170,6 +170,12 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Use when / Usar quando:** before publishing public routes, OAuth or data-access changes / antes de publicar rotas públicas, OAuth ou acesso novo a dados.
 - 📄 [STUDY.md](_studies/security-review/STUDY.md)
 
+### deep-research (built-in / embutida)
+- **EN:** Anthropic built-in skill that splits a question into sub-topics, runs parallel research sub-agents and merges their notes into one sourced report.
+- **PT:** Skill embutida da Anthropic que divide a pergunta em subtemas, roda pesquisadores em paralelo e junta as notas num relatório com fontes.
+- **Use when / Usar quando:** multi-source technical or market research with a recommendation / pesquisa técnica ou de mercado com muitas fontes e recomendação.
+- 📄 [STUDY.md](_studies/deep-research/STUDY.md)
+
 ### nodejs-backend-patterns ([wshobson/agents](https://github.com/wshobson/agents), MIT)
 - **EN:** Production Node.js patterns: graceful shutdown, retries with backoff, health checks, non-overlapping jobs.
 - **PT:** Padrões de Node.js em produção: desligamento gracioso, novas tentativas com espera, rota de saúde, tarefas sem sobreposição.
