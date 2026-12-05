@@ -62,6 +62,10 @@ Este repositório fica clonado direto em `~/.claude/skills/`, então toda skill 
 | [ask-sonner](ask-sonner/STUDY.md) | Guia de biblioteca | Guia do Sonner, biblioteca de notificações para React | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [ask-emil](ask-emil/STUDY.md) | Roteador | Qual skill do Emil (ou sequência) serve para o seu caso (`/ask-emil`) | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [write-swift](write-swift/STUDY.md) | Swift | Swift moderno: concorrência do Swift 6, tipos por valor, Swift Testing | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| [security-audit](security-audit/STUDY.md) | Segurança | Auditoria da Cloudflare a partir do código: só falhas que cruzam fronteira, verificadas à parte | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| [diagnosing-bugs](diagnosing-bugs/STUDY.md) | Engenharia | Disciplina para bugs difíceis: primeiro um teste que fica vermelho, depois hipóteses | [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [tdd](tdd/STUDY.md) | Engenharia | Ciclo vermelho → verde com testes nas interfaces públicas, sem teste tautológico | [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [codebase-design](codebase-design/STUDY.md) | Engenharia | Vocabulário de módulos profundos: teste da exclusão, costuras, adaptadores | [mattpocock/skills](https://github.com/mattpocock/skills) |
 
 ## 📦 Estudadas, não instaladas
 
@@ -73,6 +77,7 @@ Este repositório fica clonado direto em `~/.claude/skills/`, então toda skill 
 | [deep-research](_studies/deep-research/STUDY.md) | Skill embutida: pesquisadores em paralelo juntados num relatório com fontes | Embutida, não copiada aqui; só notas e registro de uso |
 | [nodejs-backend-patterns](_studies/nodejs-backend-patterns/STUDY.md) | Padrões de Node.js em produção: desligamento gracioso, novas tentativas, rota de saúde | Lida e aplicada, não instalada; notas e registro de uso |
 | [cloud-design-patterns](_studies/cloud-design-patterns/STUDY.md) | Padrões de confiabilidade: nova tentativa, disjuntor, reservas, garantia de entrega | Lida e aplicada, não instalada; notas e registro de uso |
+| [karpathy-guidelines](_studies/karpathy-guidelines/STUDY.md) | Quatro regras contra erros comuns de agentes (supor, complicar, mexer demais) | Sem arquivo de licença na origem; só notas e registro de uso |
 
 ➡️ Detalhes, casos de uso e combinações: **[CATALOG.md](CATALOG.md)**
 

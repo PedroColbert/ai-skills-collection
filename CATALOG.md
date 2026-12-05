@@ -149,6 +149,24 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 
 ---
 
+## 🔧 Engineering & security / Engenharia e segurança
+
+### security-audit ([cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), MIT)
+- **EN:** Source-first security audit. A finding needs a crossed trust boundary and a concrete result; candidates are verified by independent sub-agents. Guidance mode by default; full six-phase audit only when asked.
+- **PT:** Auditoria de segurança a partir do código. Falha precisa cruzar uma fronteira de confiança e ter resultado concreto; cada candidata é verificada por outro subagente. Por padrão só orienta; a auditoria completa de seis fases só quando pedida.
+- **Use when / Usar quando:** before launching a SaaS, after auth / multi-tenant / webhook changes / antes de abrir um SaaS, depois de mexer em login, multi-conta ou webhooks.
+- **Avoid / Evitar:** quick diff checks (use `security-review`) / conferência rápida de diff.
+- 📄 [STUDY.md](security-audit/STUDY.md)
+
+### diagnosing-bugs · tdd · codebase-design ([mattpocock/skills](https://github.com/mattpocock/skills), MIT)
+- **EN:** `diagnosing-bugs`: build a fast red-capable loop before any theory. `tdd`: one test → one implementation, tests at public seams, mocks only at system edges. `codebase-design`: deep modules, deletion test, "one adapter = hypothetical seam".
+- **PT:** `diagnosing-bugs`: montar um teste rápido que fica vermelho antes de qualquer teoria. `tdd`: um teste → uma implementação, testes nas interfaces públicas, mock só nas bordas. `codebase-design`: módulos profundos, teste da exclusão, "um adaptador = costura hipotética".
+- **Use when / Usar quando:** hard bugs, new features with tests, cleanup refactors / bugs difíceis, funções novas com teste, refatoração de limpeza.
+- **Pairs with / Combina com:** `_studies/karpathy-guidelines`, `security-audit`.
+- 📄 [diagnosing-bugs](diagnosing-bugs/STUDY.md) · [tdd](tdd/STUDY.md) · [codebase-design](codebase-design/STUDY.md)
+
+---
+
 ## 📦 Studied collections (not installed) / Coleções estudadas (não instaladas)
 
 ### ECC — Everything Claude Code
@@ -187,6 +205,12 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **PT:** Catálogo de padrões de confiabilidade: nova tentativa, disjuntor, reservas, idempotência, garantia de entrega, monitoramento.
 - **Use when / Usar quando:** designing queues, workers and reconnect logic / projetar filas, workers e reconexão.
 - 📄 [STUDY.md](_studies/cloud-design-patterns/STUDY.md)
+
+### karpathy-guidelines ([multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills), no license file)
+- **EN:** Four rules for coding agents: think before coding, simplicity first, surgical changes, goal-driven execution.
+- **PT:** Quatro regras para agentes: pensar antes de codar, simplicidade primeiro, mudanças cirúrgicas, execução guiada por meta.
+- **Use when / Usar quando:** as a baseline in any `CLAUDE.md`; reviewing diffs for scope creep / como base em qualquer `CLAUDE.md`; revisar diffs com escopo inchado.
+- 📄 [STUDY.md](_studies/karpathy-guidelines/STUDY.md)
 
 ---
 

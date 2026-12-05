@@ -62,6 +62,10 @@ This repository is cloned directly into `~/.claude/skills/`, so every skill here
 | [ask-sonner](ask-sonner/STUDY.md) | Library guide | Guide to Sonner, the React toast library | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [ask-emil](ask-emil/STUDY.md) | Router | Which Emil skill or sequence fits your situation (`/ask-emil`) | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [write-swift](write-swift/STUDY.md) | Swift | Modern Swift: Swift 6 concurrency, value types, Swift Testing, macros | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| [security-audit](security-audit/STUDY.md) | Security | Cloudflare's source-first audit: only boundary-crossing findings, independently verified | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| [diagnosing-bugs](diagnosing-bugs/STUDY.md) | Engineering | Hard-bug discipline: red-capable feedback loop first, then ranked hypotheses | [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [tdd](tdd/STUDY.md) | Engineering | Red → green loop with tests at public seams, no tautological tests | [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [codebase-design](codebase-design/STUDY.md) | Engineering | Deep-module vocabulary: deletion test, seams, adapters | [mattpocock/skills](https://github.com/mattpocock/skills) |
 
 ## 📦 Studied, not installed
 
@@ -73,6 +77,7 @@ This repository is cloned directly into `~/.claude/skills/`, so every skill here
 | [deep-research](_studies/deep-research/STUDY.md) | Built-in skill: parallel research sub-agents merged into one sourced report | Built-in, not copied here; notes and usage log only |
 | [nodejs-backend-patterns](_studies/nodejs-backend-patterns/STUDY.md) | Production Node.js patterns: graceful shutdown, retries, health checks | Read and applied, not installed; notes and usage log |
 | [cloud-design-patterns](_studies/cloud-design-patterns/STUDY.md) | Reliability patterns: retry, circuit breaker, leases, delivery semantics | Read and applied, not installed; notes and usage log |
+| [karpathy-guidelines](_studies/karpathy-guidelines/STUDY.md) | Four rules against common agent coding mistakes (assume, over-engineer, touch too much) | No license file upstream; notes and usage log only |
 
 ➡️ Full details, use cases and combinations: **[CATALOG.md](CATALOG.md)**
 

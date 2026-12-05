@@ -45,6 +45,10 @@ Todos os arquivos destas skills, exceto o `STUDY.md`, pertencem aos autores orig
 | ui-ux-pro-max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | (c) 2024 Next Level Builder |
 | web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT (stated in upstream README; no LICENSE file upstream) | Vercel, Inc. |
 | vercel-react-best-practices | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT (stated in upstream README) | Vercel, Inc. |
+| security-audit | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT | (c) 2025-2026 Cloudflare, Inc. |
+| diagnosing-bugs | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
+| tdd | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
+| codebase-design | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
 
 Skills whose license does not allow redistribution are **not** copied here — only a study note under `_studies/` with a link to the original.
 
