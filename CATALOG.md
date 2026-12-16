@@ -188,6 +188,12 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Use when / Usar quando:** before publishing public routes, OAuth or data-access changes / antes de publicar rotas públicas, OAuth ou acesso novo a dados.
 - 📄 [STUDY.md](_studies/security-review/STUDY.md)
 
+### code-review (built-in / embutida)
+- **EN:** Claude Code built-in correctness review of the diff, a branch or a path, at a chosen effort level. Each finding carries a concrete failure scenario and a severity.
+- **PT:** Revisão de bugs embutida do Claude Code sobre o diff, uma branch ou uma pasta, no nível de esforço escolhido. Cada achado vem com cenário de falha e gravidade.
+- **Use when / Usar quando:** before publishing, or to sweep merged code by path / antes de publicar, ou para varrer código já na main por pasta.
+- 📄 [STUDY.md](_studies/code-review/STUDY.md)
+
 ### deep-research (built-in / embutida)
 - **EN:** Anthropic built-in skill that splits a question into sub-topics, runs parallel research sub-agents and merges their notes into one sourced report.
 - **PT:** Skill embutida da Anthropic que divide a pergunta em subtemas, roda pesquisadores em paralelo e junta as notas num relatório com fontes.
