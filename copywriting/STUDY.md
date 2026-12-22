@@ -49,3 +49,5 @@
 
 - **2026-11-15 — pedro-colbert-portfolio** (online CV site, Vite + TS + GSAP + React islands): installed as a project skill for the site's design and motion work.
 - **2026-11-15 — pedro-colbert-portfolio** (currículo online, Vite + TS + GSAP + ilhas React): instalada como skill do projeto para o design e as animações do site.
+- **2026-12-22 — mktafility** (affiliate automation portal): plain, checkable wording for the proposed store connection steps.
+- **2026-12-22 — mktafility** (portal de automação de afiliados): textos simples e verificáveis para o passo a passo proposto de conexão com a loja.
