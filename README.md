@@ -66,6 +66,7 @@ This repository is cloned directly into `~/.claude/skills/`, so every skill here
 | [diagnosing-bugs](diagnosing-bugs/STUDY.md) | Engineering | Hard-bug discipline: red-capable feedback loop first, then ranked hypotheses | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [tdd](tdd/STUDY.md) | Engineering | Red → green loop with tests at public seams, no tautological tests | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [codebase-design](codebase-design/STUDY.md) | Engineering | Deep-module vocabulary: deletion test, seams, adapters | [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [ponytail](ponytail/STUDY.md) | Engineering | Lazy senior dev mode: the smallest change that fully solves the task | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
 
 ## 📦 Studied, not installed
 

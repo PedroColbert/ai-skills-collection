@@ -165,6 +165,14 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Pairs with / Combina com:** `_studies/karpathy-guidelines`, `security-audit`.
 - 📄 [diagnosing-bugs](diagnosing-bugs/STUDY.md) · [tdd](tdd/STUDY.md) · [codebase-design](codebase-design/STUDY.md)
 
+### ponytail ([DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), MIT)
+- **EN:** Lazy senior dev mode: skip it, reuse it, or write the minimum; never cuts security, validation or accessibility.
+- **PT:** Modo dev sênior preguiçoso: não fazer, reaproveitar ou escrever o mínimo; nunca corta segurança, validação ou acessibilidade.
+- **Use when / Usar quando:** any coding or setup task prone to extras / tarefas de código ou instalação que costumam ganhar extras.
+- **Avoid / Evitar:** design exploration / exploração de design.
+- **Pairs with / Combina com:** `codebase-design`, `tdd`, `_studies/karpathy-guidelines`.
+- 📄 [STUDY.md](ponytail/STUDY.md)
+
 ---
 
 ## 📦 Studied collections (not installed) / Coleções estudadas (não instaladas)

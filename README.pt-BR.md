@@ -66,6 +66,7 @@ Este repositório fica clonado direto em `~/.claude/skills/`, então toda skill 
 | [diagnosing-bugs](diagnosing-bugs/STUDY.md) | Engenharia | Disciplina para bugs difíceis: primeiro um teste que fica vermelho, depois hipóteses | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [tdd](tdd/STUDY.md) | Engenharia | Ciclo vermelho → verde com testes nas interfaces públicas, sem teste tautológico | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [codebase-design](codebase-design/STUDY.md) | Engenharia | Vocabulário de módulos profundos: teste da exclusão, costuras, adaptadores | [mattpocock/skills](https://github.com/mattpocock/skills) |
+| [ponytail](ponytail/STUDY.md) | Engenharia | Modo dev sênior preguiçoso: a menor mudança que resolve a tarefa por inteiro | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) |
 
 ## 📦 Estudadas, não instaladas
 

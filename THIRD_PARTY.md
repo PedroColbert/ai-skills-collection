@@ -49,6 +49,7 @@ Todos os arquivos destas skills, exceto o `STUDY.md`, pertencem aos autores orig
 | diagnosing-bugs | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
 | tdd | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
 | codebase-design | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
+| ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | (c) 2026 DietrichGebert |
 
 Skills whose license does not allow redistribution are **not** copied here — only a study note under `_studies/` with a link to the original.
 
