@@ -127,6 +127,18 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Use when / Usar quando:** hero copy, CV text, landing pages / textos de hero, currículo, landing pages.
 - 📄 [STUDY.md](copywriting/STUDY.md)
 
+### ugc-ad-scripts
+- **EN:** Short sales-video scripts (hook, body, call to action) built only from real evidence, with disclosure rules.
+- **PT:** Roteiros de vídeo curto de venda (gancho, corpo, chamada) só com provas reais e aviso de publicidade.
+- **Use when / Usar quando:** product Reels, ad scripts / Reels de produto, roteiro de anúncio.
+- 📄 [STUDY.md](ugc-ad-scripts/STUDY.md)
+
+### short-form-video
+- **EN:** Pacing rules for vertical video: text hook in frame one, a cut every 2–4 s, works on mute, safe areas.
+- **PT:** Regras de ritmo para vídeo vertical: gancho escrito no primeiro quadro, corte a cada 2 a 4 s, funciona no mudo, áreas seguras.
+- **Use when / Usar quando:** editing Reels, TikTok, Shorts / editar Reels, TikTok, Shorts.
+- 📄 [STUDY.md](short-form-video/STUDY.md)
+
 ---
 
 ## 📱 Mobile UI

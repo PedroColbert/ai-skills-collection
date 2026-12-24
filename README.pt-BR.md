@@ -45,6 +45,8 @@ Este repositório fica clonado direto em `~/.claude/skills/`, então toda skill 
 | [web-design-guidelines](web-design-guidelines/STUDY.md) | Revisão de UI | Audita o código da interface pelas diretrizes da Vercel | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | [vercel-react-best-practices](vercel-react-best-practices/STUDY.md) | React / Next.js | Regras de desempenho da Vercel para React e Next.js, por impacto | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | [copywriting](copywriting/STUDY.md) | Conteúdo | Textos de página com afirmações comprováveis e sem cara de IA | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| [ugc-ad-scripts](ugc-ad-scripts/STUDY.md) | Conteúdo | Roteiros de vídeo curto de venda só com provas reais | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills) |
+| [short-form-video](short-form-video/STUDY.md) | Vídeo | Ritmo, ganchos e áreas seguras para vídeo vertical | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) |
 | [animate-expo](animate-expo/STUDY.md) | Animação / React Native | Sequência de animação para Expo: Reanimated, gestos, vibração | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [gestures](gestures/STUDY.md) | Animação | Arrastar, deslizar e sheets que seguem o dedo e podem ser interrompidos | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [animation-performance](animation-performance/STUDY.md) | Animação / Desempenho | Descobre por que a animação engasga; só propriedades baratas | [emilkowalski/skills](https://github.com/emilkowalski/skills) |

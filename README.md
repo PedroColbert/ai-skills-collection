@@ -45,6 +45,8 @@ This repository is cloned directly into `~/.claude/skills/`, so every skill here
 | [web-design-guidelines](web-design-guidelines/STUDY.md) | UI review | Audit UI code against Vercel's Web Interface Guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | [vercel-react-best-practices](vercel-react-best-practices/STUDY.md) | React / Next.js | Vercel's performance rules for React and Next.js, ranked by impact | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | [copywriting](copywriting/STUDY.md) | Content | Page copy with supportable claims and no AI tells | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| [ugc-ad-scripts](ugc-ad-scripts/STUDY.md) | Content | Short sales-video scripts built only from real evidence | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills) |
+| [short-form-video](short-form-video/STUDY.md) | Video | Pacing, hooks and safe areas for vertical video | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) |
 | [animate-expo](animate-expo/STUDY.md) | Motion / React Native | Animation build sequence for Expo: Reanimated, gestures, haptics | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [gestures](gestures/STUDY.md) | Motion | Drag, swipe and sheets that track the finger 1:1 and stay interruptible | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [animation-performance](animation-performance/STUDY.md) | Motion / Performance | Find why animations drop frames; composite-only properties | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
