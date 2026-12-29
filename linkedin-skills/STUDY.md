@@ -61,3 +61,6 @@
 `copywriting` (wording / textos)
 
 ## 🧪 Used in / Usada em
+
+- **2026-12-29 — personal LinkedIn**: rewrote a draft about AI agent approvals: concrete hook, shorter body, claims rechecked at the source.
+- **2026-12-29 — LinkedIn pessoal**: reescreveu um rascunho sobre aprovações de agentes de IA: gancho concreto, texto menor, afirmações conferidas na fonte.
