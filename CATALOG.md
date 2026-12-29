@@ -127,6 +127,12 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Use when / Usar quando:** hero copy, CV text, landing pages / textos de hero, currículo, landing pages.
 - 📄 [STUDY.md](copywriting/STUDY.md)
 
+### linkedin-skills
+- **EN:** Bundle of 12: write posts, pick hooks, review AI tells, comment, reply, plan the week, rewrite the profile, interview for material. Text only.
+- **PT:** Pacote com 12: escrever posts, escolher ganchos, tirar cara de IA, comentar, responder, planejar a semana, refazer o perfil, entrevistar para achar assunto. Só texto.
+- **Use when / Usar quando:** anything for LinkedIn / qualquer texto para o LinkedIn.
+- 📄 [STUDY.md](linkedin-skills/STUDY.md)
+
 ### ugc-ad-scripts
 - **EN:** Short sales-video scripts (hook, body, call to action) built only from real evidence, with disclosure rules.
 - **PT:** Roteiros de vídeo curto de venda (gancho, corpo, chamada) só com provas reais e aviso de publicidade.

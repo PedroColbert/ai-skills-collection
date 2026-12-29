@@ -41,6 +41,7 @@ Todos os arquivos destas skills, exceto o `STUDY.md`, pertencem aos autores orig
 | copywriting | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | (c) 2025 Corey Haines |
 | ugc-ad-scripts | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills) | MIT | (c) 2026 Nativa Labs |
 | short-form-video | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | MIT | (c) 2026 iart.ai |
+| linkedin-skills | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — text only: `lib/`, `scripts/`, tests and assets left out; root `SKILL.md` name, description and opening note changed | (c) 2026 Sergey Bulaev |
 | frontend-design | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 (`LICENSE.txt`) | Anthropic |
 | gsap-plugins | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT | (c) 2026 GreenSock |
 | gsap-scrolltrigger | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT | (c) 2026 GreenSock |

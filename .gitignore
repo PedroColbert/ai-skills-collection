@@ -5,3 +5,4 @@ node_modules/
 .reanimate/
 __pycache__/
 *.pyc
+linkedin-memory/
