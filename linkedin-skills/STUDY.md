@@ -64,3 +64,5 @@
 
 - **2026-12-29 — personal LinkedIn**: rewrote a draft about AI agent approvals: concrete hook, shorter body, claims rechecked at the source.
 - **2026-12-29 — LinkedIn pessoal**: reescreveu um rascunho sobre aprovações de agentes de IA: gancho concreto, texto menor, afirmações conferidas na fonte.
+- **2026-12-29 — personal LinkedIn**: drafted and audited a post about MCP and authentication in FastAPI, with the behaviour reproduced in a minimal app.
+- **2026-12-29 — LinkedIn pessoal**: escreveu e auditou um rascunho sobre MCP e autenticação no FastAPI, com o comportamento reproduzido num app mínimo.
