@@ -5,3 +5,8 @@ node_modules/
 .reanimate/
 __pycache__/
 *.pyc
+
+# LinkedIn skills: personal memory and keys never go to the repo
+linkedin-memory/
+_linkedin-shared/memory/
+.env

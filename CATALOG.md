@@ -139,6 +139,27 @@ Commands in `/slash` form are **manual-only** (`disable-model-invocation`) / Os 
 - **Use when / Usar quando:** editing Reels, TikTok, Shorts / editar Reels, TikTok, Shorts.
 - 📄 [STUDY.md](short-form-video/STUDY.md)
 
+### LinkedIn Skills ([sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills), MIT)
+- **EN:** Twelve skills for writing, reviewing, planning and following up on LinkedIn posts. Draft-only here: no keys configured.
+- **PT:** Doze skills para escrever, revisar, planejar e acompanhar posts no LinkedIn. Aqui só geram rascunho: nenhuma chave configurada.
+- **Avoid / Evitar:** LinkedIn Ads; treating their reach percentages as facts / anúncios do LinkedIn; tratar os percentuais de alcance como fato.
+- 📄 [Security review and shared files / Revisão de segurança e arquivos comuns](_linkedin-shared/STUDY.md)
+
+| Situation / Situação | Skill |
+|---|---|
+| New post from a topic, notes or a transcript / Post novo a partir de tema, notas ou transcrição | [`linkedin-post-writer`](linkedin-post-writer/STUDY.md) |
+| Before publishing any draft; to build your voice profile / Antes de publicar qualquer rascunho; para montar seu perfil de voz | [`linkedin-humanizer`](linkedin-humanizer/STUDY.md) |
+| Posts sound generic because the material is missing / O post fica genérico porque falta material | [`linkedin-interviewer`](linkedin-interviewer/STUDY.md) |
+| Building an editorial calendar / Montar calendário editorial | [`linkedin-content-planner`](linkedin-content-planner/STUDY.md) |
+| You already have longer content / Você já tem um conteúdo maior | [`linkedin-repurposer`](linkedin-repurposer/STUDY.md) |
+| Studying a post you liked / Estudar um post de que gostou | [`linkedin-hook-extractor`](linkedin-hook-extractor/STUDY.md) |
+| Commenting on a specific post / Comentar um post específico | [`linkedin-comment-drafter`](linkedin-comment-drafter/STUDY.md) |
+| Your post received comments / Seu post recebeu comentários | [`linkedin-reply-handler`](linkedin-reply-handler/STUDY.md) |
+| Following up on comments you left / Acompanhar comentários que você fez | [`linkedin-thread-monitor`](linkedin-thread-monitor/STUDY.md) |
+| Understanding who a post reached / Entender quem o post alcançou | [`linkedin-engager-analytics`](linkedin-engager-analytics/STUDY.md) |
+| Refreshing a LinkedIn profile / Atualizar o perfil do LinkedIn | [`linkedin-profile-optimizer`](linkedin-profile-optimizer/STUDY.md) |
+| A company wants several people posting / A empresa quer várias pessoas publicando | [`linkedin-employee-advocacy`](linkedin-employee-advocacy/STUDY.md) |
+
 ---
 
 ## 📱 Mobile UI

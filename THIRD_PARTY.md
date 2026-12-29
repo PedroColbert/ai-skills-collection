@@ -52,6 +52,19 @@ Todos os arquivos destas skills, exceto o `STUDY.md`, pertencem aos autores orig
 | tdd | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
 | codebase-design | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | (c) 2026 Matt Pocock |
 | ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | (c) 2026 DietrichGebert |
+| linkedin-post-writer | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-humanizer | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-interviewer | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-content-planner | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-repurposer | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-hook-extractor | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-comment-drafter | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-reply-handler | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-thread-monitor | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-engager-analytics | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-profile-optimizer | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| linkedin-employee-advocacy | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
+| _linkedin-shared | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | MIT — shared paths adapted | (c) 2026 Sergey Bulaev |
 
 Skills whose license does not allow redistribution are **not** copied here — only a study note under `_studies/` with a link to the original.
 
